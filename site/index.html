@@ -3,233 +3,319 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!--
-      TODO before launch:
-      1. Replace https://blura.example with the production origin (this page, privacy.html, cookies.html, robots.txt, sitemap.xml). Or set SITE_ORIGIN for the build.
-      2. Replace mailto:book@blura.example with the real booking link. It is not a live inbox.
-    -->
-    <title>BLURA LTD — Growth diagnostics and implementation</title>
-    <meta name="description" content="BLURA LTD finds where a UK business is losing leads and revenue, then builds the fix across the website, ads, follow-up, CRM and sales process.">
-    <link rel="canonical" href="https://blura.example/">
+    <title>BLURA — See where your enquiries are leaking</title>
+    <meta name="description" content="See where your enquiries leak. BLURA's growth diagnostic is a written leak report, a walkthrough, and a prioritised fix plan for UK small and medium businesses.">
+    <link rel="canonical" href="__SITE_ORIGIN__/">
+    <link rel="alternate" type="text/markdown" href="__SITE_ORIGIN__/index.md" title="Markdown copy">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="BLURA LTD">
+    <meta property="og:site_name" content="BLURA">
     <meta property="og:locale" content="en_GB">
-    <meta property="og:title" content="Find where a UK business is losing leads and revenue.">
-    <meta property="og:description" content="BLURA LTD finds where a UK business is losing leads and revenue, then builds the fix across the website, ads, follow-up, CRM and sales process.">
-    <meta property="og:url" content="https://blura.example/">
-    <meta property="og:image" content="https://blura.example/og.png">
+    <meta property="og:title" content="See exactly where your enquiries are leaking">
+    <meta property="og:description" content="A written leak report, a walkthrough call, and a prioritised fix plan for UK small and medium businesses.">
+    <meta property="og:url" content="__SITE_ORIGIN__/">
+    <meta property="og:image" content="__SITE_ORIGIN__/og.png">
     <meta property="og:image:type" content="image/png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="BLURA LTD. Find where a UK business is losing leads and revenue.">
+    <meta property="og:image:alt" content="BLURA. See exactly where your enquiries are leaking.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Find where a UK business is losing leads and revenue.">
-    <meta name="twitter:description" content="BLURA LTD finds where a UK business is losing leads and revenue, then builds the fix across the website, ads, follow-up, CRM and sales process.">
-    <meta name="twitter:image" content="https://blura.example/og.png">
-    <meta name="twitter:image:alt" content="BLURA LTD. Find where a UK business is losing leads and revenue.">
-    <meta name="theme-color" content="#F2EFE6">
+    <meta name="twitter:title" content="See exactly where your enquiries are leaking">
+    <meta name="twitter:description" content="A written leak report, a walkthrough call, and a prioritised fix plan for UK small and medium businesses.">
+    <meta name="twitter:image" content="__SITE_ORIGIN__/og.png">
+    <meta name="twitter:image:alt" content="BLURA. See exactly where your enquiries are leaking.">
+    <meta name="theme-color" content="#070A12">
     <meta name="author" content="BLURA LTD">
     <link rel="icon" href="/favicon.ico" sizes="32x32">
     <link rel="icon" href="/monogram.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="preload" href="/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fonts/bodoni-moda-italic.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/styles.css">
+    <script type="application/ld+json">
+{"@context":"https://schema.org","@type":["Organization","ProfessionalService"],"name":"BLURA LTD","url":"__SITE_ORIGIN__","logo":"__SITE_ORIGIN__/monogram.svg","image":"__SITE_ORIGIN__/og.png","description":"Growth diagnostic for UK small and medium businesses. Finds where enquiries leak, and can build the fix.","founder":{"@type":"Person","name":"Ghassan Alsaqati","jobTitle":"Founder and director"},"address":{"@type":"PostalAddress","addressLocality":"London","addressCountry":"GB"},"areaServed":{"@type":"Country","name":"United Kingdom"},"foundingDate":"2026-10","identifier":{"@type":"PropertyValue","propertyID":"Companies House number","value":"17502031"},"knowsAbout":["Websites","Paid advertising","Lead generation","CRM automation","AI automation"]}
+    </script>
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>
-    <header class="site-header">
-      <div class="wrap header-inner">
+    <div class="nav-bar">
+      <header class="nav">
         <a class="brand" href="/">
-          <img class="mark" src="/monogram.svg" width="36" height="36" alt="">
-          <span class="brand-name">BLURA</span>
+          <img src="/monogram.svg" width="28" height="28" alt="">
+          BLURA
         </a>
-        <nav class="nav" aria-label="Primary">
-          <a href="/#how">How it works</a>
-          <a href="/#work">The work</a>
-          <a href="/#questions">Questions</a>
-          <!-- TODO: replace with the real booking URL. mailto:book@blura.example is not a live inbox. -->
-          <a class="button button-small" href="mailto:book@blura.example?subject=Growth%20diagnostic%20call">Book a growth diagnostic call</a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#offer">The diagnostic</a>
+          <a href="#how">How it works</a>
+          <a href="#questions">Questions</a>
         </nav>
-      </div>
-    </header>
+        <details class="nav-toggle">
+          <summary>Menu</summary>
+          <nav class="sheet" aria-label="Primary">
+            <a href="#offer">The diagnostic</a>
+            <a href="#how">How it works</a>
+            <a href="#questions">Questions</a>
+          </nav>
+        </details>
+      </header>
+    </div>
     <main id="content">
       <section class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <p class="eyebrow">Growth diagnostic</p>
+            <h1>See exactly where<br>your enquiries are<br><span class="accent">leaking.</span></h1>
+            <p class="lede">Before you spend another pound on ads. You get a written leak report, a walkthrough call, and a fix plan in priority order.</p>
+            <p class="hero-actions">
+              <a class="button" href="__BOOKING_URL__">See where my leads are leaking</a>
+              <a class="text-link" href="#how">How it works</a>
+            </p>
+          </div>
+          <div class="hero-visual">
+            <div class="glow" aria-hidden="true"></div>
+            <div class="tilt" data-tilt>
+              <div class="plate" aria-hidden="true"></div>
+              <aside class="report" aria-label="Sample growth diagnostic. Figures redacted.">
+                <p class="report-label">Sample report</p>
+                <p class="report-name">Growth diagnostic</p>
+                <h2 class="visually-hidden">Leak map in the sample report</h2>
+                <ul class="map">
+                  <li><span class="stage">Website</span><span class="where">Page to enquiry</span><span></span></li>
+                  <li><span class="stage">Ads</span><span class="where">After the click</span><span class="flag">Leak</span></li>
+                  <li><span class="stage">Follow-up</span><span class="where">First reply</span><span class="flag">Leak</span></li>
+                  <li><span class="stage">CRM</span><span class="where">Record and next step</span><span></span></li>
+                  <li><span class="stage">Sales</span><span class="where">Conversation to close</span><span></span></li>
+                </ul>
+                <h3>Findings</h3>
+                <div class="redact" aria-hidden="true"><span></span><span></span><span></span></div>
+                <h3>Fix plan</h3>
+                <div class="redact" aria-hidden="true"><span></span><span></span></div>
+                <p class="visually-hidden">Findings and the fix plan are redacted in this sample.</p>
+                <p class="report-note">Sample report. No client figures.</p>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band path-band" id="path">
         <div class="wrap">
-          <p class="kicker">Growth diagnostics and implementation</p>
-          <h1>Find where a UK business is <em>losing</em> leads and revenue.</h1>
-          <div class="hero-grid">
-            <div class="hero-copy">
-              <p class="deck">BLURA LTD is a growth diagnostics and implementation consultancy for UK small and medium businesses. We find where leads and revenue are being lost, across the website, the ads, the follow-up, the CRM and the sales process. Then we build the fix.</p>
-              <!-- TODO: replace with the real booking URL. mailto:book@blura.example is not a live inbox. -->
-              <a class="button" href="mailto:book@blura.example?subject=Growth%20diagnostic%20call">Book a growth diagnostic call</a>
-              <p class="note">Booking link to be added. The address on this button is a placeholder.</p>
-            </div>
-            <aside class="index" aria-labelledby="where-label">
-              <p class="kicker" id="where-label">Where we look</p>
-              <ol>
-                <li><span class="num" aria-hidden="true">01</span> Website</li>
-                <li><span class="num" aria-hidden="true">02</span> Paid ads</li>
-                <li><span class="num" aria-hidden="true">03</span> Follow-up</li>
-                <li><span class="num" aria-hidden="true">04</span> CRM</li>
-                <li><span class="num" aria-hidden="true">05</span> Sales process</li>
-              </ol>
-            </aside>
+          <div class="path-head">
+            <h2>Follow one enquiry.</h2>
+            <p>From the ad to a sale. In this sample the line breaks in two places.</p>
           </div>
-          <dl class="facts">
+          <div class="trail" data-trail>
+            <div class="trail-line" aria-hidden="true"><i></i></div>
+            <ul>
+              <li class="is-break">
+                <span class="dot"></span>
+                <h3>Ad</h3>
+                <p>After the click</p>
+                <span class="flag">Leak</span>
+              </li>
+              <li>
+                <span class="dot"></span>
+                <h3>Page</h3>
+                <p>The visit</p>
+              </li>
+              <li>
+                <span class="dot"></span>
+                <h3>Enquiry</h3>
+                <p>The form or the call</p>
+              </li>
+              <li class="is-break">
+                <span class="dot"></span>
+                <h3>Reply</h3>
+                <p>First response</p>
+                <span class="flag">Leak</span>
+              </li>
+              <li>
+                <span class="dot"></span>
+                <h3>CRM</h3>
+                <p>The record</p>
+              </li>
+              <li>
+                <span class="dot"></span>
+                <h3>Sale</h3>
+                <p>The conversation</p>
+              </li>
+            </ul>
+          </div>
+          <p class="path-note">Sample path. The red marks show where a leak can be flagged. They are not a client result.</p>
+        </div>
+      </section>
+
+
+      <section class="paper look" id="look">
+        <div class="wrap">
+          <h2 class="section-title">Where we look</h2>
+          <p class="intro">Five places an enquiry can drop off. The report marks the ones that are leaking.</p>
+          <div class="look-list">
+            <div><h3>Website</h3><p>The page between a visit and an enquiry.</p></div>
+            <div><h3>Ads</h3><p>What happens after the click, before anyone lands.</p></div>
+            <div><h3>Follow-up</h3><p>Whether the first reply goes out, and how long it takes.</p></div>
+            <div><h3>CRM</h3><p>Whether the enquiry becomes a record with a next step.</p></div>
+            <div><h3>Sales</h3><p>The conversation from the first talk through to a close.</p></div>
+          </div>
+        </div>
+      </section>
+      <section class="paper offer" id="offer">
+        <div class="wrap offer-grid">
+          <div>
+            <h2>The diagnostic</h2>
+            <p class="intro">Read this against your own business. If it fits, the form is at the bottom of the page.</p>
+          </div>
+          <div class="offer-card">
+            <h3>You leave with</h3>
+            <ul class="leave">
+              <li>A written leak report</li>
+              <li>A call to walk through it</li>
+              <li>A fix plan in priority order</li>
+            </ul>
+            <div class="terms">
+              <div><span>Time</span><strong>__DURATION_PUBLIC__</strong></div>
+              <div><span>Price</span><strong>__PRICE_PUBLIC__</strong></div>
+            </div>
+            <p class="fit"><strong>Covers.</strong> Your website, ads, follow-up, CRM and sales process. We mark the points where enquiries drop off.</p>
+            <p class="fit"><strong>For.</strong> UK small and medium businesses that get enquiries, or pay for ads, and cannot show where those enquiries drop off.</p>
+            <p class="fit"><strong>Not for.</strong> Companies outside the UK. A one-off campaign with no system left running afterwards.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="paper follow" id="how">
+        <div class="wrap">
+          <h2 class="section-title">How it works</h2>
+          <div class="steps">
+            <article class="step">
+              <h3>Diagnose</h3>
+              <p>We follow an enquiry from the ad or the page through to a conversation. Then we write down where it leaks.</p>
+            </article>
+            <article class="step">
+              <h3>Then you choose</h3>
+              <p>The plan is yours. Use it yourself, or ask us to build the fix.</p>
+            </article>
+            <article class="step">
+              <h3>If you want it built</h3>
+              <p>That is a separate piece of work. The diagnostic stands on its own.</p>
+            </article>
+          </div>
+          <p class="tools-lead">If you want it built, the work can include:</p>
+          <ul class="tools">
+            <li>Websites</li>
+            <li>Paid ads, including on Meta</li>
+            <li>Lead generation</li>
+            <li>CRM setup and automation in HighLevel and Zoho</li>
+            <li>AI automations, where the task is clearly defined</li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <ul>
+            <li>Meta</li>
+            <li>HighLevel</li>
+            <li>Zoho</li>
+            <li>Websites</li>
+            <li>Lead generation</li>
+            <li>AI automations</li>
+            <li>Netlify</li>
+          </ul>
+          <ul>
+            <li>Meta</li>
+            <li>HighLevel</li>
+            <li>Zoho</li>
+            <li>Websites</li>
+            <li>Lead generation</li>
+            <li>AI automations</li>
+            <li>Netlify</li>
+          </ul>
+        </div>
+      </div>
+
+      <section class="paper proof" id="proof">
+        <div class="wrap">
+          <p class="proof-kicker">First client</p>
+          <h2>Damas Accounting.</h2>
+          <p>A UK accounting firm.</p>
+        </div>
+      </section>
+
+      <section class="paper" id="founder">
+        <div class="wrap">
+          <h2 class="section-title">A note from me</h2>
+          <div class="founder">
+            <figure class="founder-slot">
+              <!-- TODO: replace this monogram with a photograph of Ghassan Alsaqati. Do not drop in a stock photo. -->
+              <div class="slot-mark" role="img" aria-label="Ghassan Alsaqati">GA</div>
+            </figure>
             <div>
-              <dt>Company</dt>
-              <dd>BLURA LTD</dd>
-            </div>
-            <div>
-              <dt>Companies House</dt>
-              <dd>No. 17502031</dd>
-            </div>
-            <div>
-              <dt>Founded</dt>
-              <dd>October 2026</dd>
-            </div>
-            <div>
-              <dt>Based</dt>
-              <dd>London (Park Royal / West London)</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-      <section class="chapter" id="problem">
-        <div class="wrap chapter-grid">
-          <p class="kicker">01</p>
-          <div class="chapter-body">
-            <h2>The loss is in the joins</h2>
-            <p>A website, a run of ads, a CRM login and a way of selling are often already in place. The leak is usually between those pieces.</p>
-            <p>A click lands on a page that does not make the next step plain. An enquiry comes in and waits. Follow-up depends on whoever remembers. The sales process is a habit spread across inboxes. Money keeps being spent, and the business cannot point to the place it is being lost.</p>
-            <p>The diagnostic is that account: where leads and revenue are dropping, named clearly, before anything is built.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="how">
-        <div class="wrap chapter-grid">
-          <p class="kicker">02</p>
-          <div class="chapter-body">
-            <h2>Diagnose, then implement</h2>
-            <div class="steps">
-              <article class="step">
-                <span class="step-num">01</span>
-                <h3>Diagnose</h3>
-                <p>We go through the website, paid ads, follow-up, the CRM and the sales process, and set out where leads and revenue are being lost.</p>
-              </article>
-              <article class="step">
-                <span class="step-num">02</span>
-                <h3>Implement</h3>
-                <p>We build what the diagnosis calls for. That can be the website, paid ads, lead generation, CRM setup and automation, and AI automations, in the combination the business needs.</p>
-              </article>
+              <p class="who"><strong>Ghassan Alsaqati</strong>Founder and director</p>
+              <p class="serif">I run BLURA from London. The job is to find where your leads are leaking, then build the fix.</p>
+              <p class="serif">I hold the work to a high standard: clear commitments, accountability, and a system that keeps working.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="chapter" id="work">
-        <div class="wrap chapter-grid">
-          <p class="kicker">03</p>
-          <div class="chapter-body">
-            <h2>What BLURA does</h2>
-            <p class="intro">What gets built follows from the diagnosis.</p>
-            <dl class="work">
-              <div>
-                <dt>Websites</dt>
-                <dd>Pages that state the offer plainly and give an enquiry a clear place to land.</dd>
-              </div>
-              <div>
-                <dt>Paid ads</dt>
-                <dd>Advertising, including on Meta, connected to what happens after the click.</dd>
-              </div>
-              <div>
-                <dt>Lead generation</dt>
-                <dd>A steady route for the right enquiries to reach the business.</dd>
-              </div>
-              <div>
-                <dt>CRM setup and automation</dt>
-                <dd>HighLevel and Zoho, set up and automated so follow-up is part of the system.</dd>
-              </div>
-              <div>
-                <dt>AI automations</dt>
-                <dd>Automations that take defined, repetitive work out of the process.</dd>
-              </div>
-            </dl>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="who">
-        <div class="wrap chapter-grid">
-          <p class="kicker">04</p>
-          <div class="chapter-body">
-            <h2>Who it is for</h2>
-            <p>UK small and medium businesses that want a clear account of where leads and revenue are being lost, and the fix built so growth is systemised and can recur.</p>
-            <p class="client"><span class="kicker">Client</span> The first client is Damas Accounting, a UK accounting firm.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="founder">
-        <div class="wrap chapter-grid">
-          <p class="kicker">05</p>
-          <div class="chapter-body">
-            <h2>From the founder</h2>
-            <p class="founder-name">Ghassan Alsaqati</p>
-            <p class="founder-role kicker">Founder and director</p>
-            <p>Ghassan Alsaqati is the founder and director of BLURA LTD. The company is based in London (Park Royal / West London).</p>
-            <p>He holds the work to a high standard, with accountability and clear commitments. The aim is recurring, systemised growth, rather than one-off hacks.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="questions">
-        <div class="wrap chapter-grid">
-          <p class="kicker">06</p>
-          <div class="chapter-body">
-            <h2>Questions</h2>
-            <div class="faq">
-              <details>
-                <summary>What is a growth diagnostic?</summary>
-                <p>A clear look at where a business is losing leads and revenue: the website, paid ads, follow-up, the CRM and the sales process. It comes before the build, so the work that follows is the work the business needs.</p>
-              </details>
-              <details>
-                <summary>What do you build?</summary>
-                <p>Websites, paid ads (including on Meta), lead generation, CRM setup and automation in HighLevel and Zoho, and AI automations. The diagnosis decides which of these are in scope.</p>
-              </details>
-              <details>
-                <summary>Does the work include implementation?</summary>
-                <p>Yes. BLURA diagnoses where leads and revenue are being lost, and then builds the fix.</p>
-              </details>
-              <details>
-                <summary>Who do you work with?</summary>
-                <p>UK small and medium businesses. The first client is Damas Accounting, a UK accounting firm.</p>
-              </details>
-              <details>
-                <summary>Where is BLURA based?</summary>
-                <p>London (Park Royal / West London). BLURA LTD is a UK company, Companies House number 17502031, founded in October 2026. Ghassan Alsaqati is the founder and director.</p>
-              </details>
-              <details>
-                <summary>How do we start?</summary>
-                <p>Book a growth diagnostic call. The booking link on this site is a placeholder until a live link is added.</p>
-              </details>
-            </div>
+      <section class="paper" id="questions">
+        <div class="wrap">
+          <h2 class="section-title">Questions</h2>
+          <div class="faq">
+            <details>
+              <summary>What does it cost?</summary>
+              <p>__PRICE_PUBLIC__. We confirm the figure before any work starts.</p>
+            </details>
+            <details>
+              <summary>How long does it take?</summary>
+              <p>__DURATION_PUBLIC__. We agree the timing before we start.</p>
+            </details>
+            <details>
+              <summary>What happens after the diagnostic?</summary>
+              <p>You have the report, the walkthrough, and the fix plan. If you want the fixes built, that is a separate piece of work. If you do not, the plan is still yours.</p>
+            </details>
+            <details>
+              <summary>Do I have to use BLURA for the fix?</summary>
+              <p>No. The diagnostic stands on its own.</p>
+            </details>
+            <details>
+              <summary>Which tools do you work with?</summary>
+              <p>Websites, paid ads including Meta, lead generation, HighLevel, Zoho, and AI automations where the task is clearly defined.</p>
+            </details>
           </div>
         </div>
       </section>
 
       <section class="close" id="book">
-        <div class="wrap">
-          <h2>Book a growth diagnostic call</h2>
-          <p class="deck">If leads are slipping between the ads, the website and the follow-up, start by having that traced.</p>
-          <!-- TODO: replace with the real booking URL. mailto:book@blura.example is not a live inbox. -->
-          <a class="button" href="mailto:book@blura.example?subject=Growth%20diagnostic%20call">Book a growth diagnostic call</a>
-          <p class="note">Booking link to be added. The address on this button is a placeholder.</p>
+        <div class="wrap close-grid">
+          <div>
+            <h2>Send the <span class="accent">details.</span></h2>
+            <p class="intro">We'll read them and write back about the diagnostic.</p>
+          </div>
+          <form class="glass-form" name="diagnostic" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="diagnostic">
+            <input type="hidden" name="subject" value="Growth diagnostic enquiry">
+            <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+            <div class="form-grid">
+              <label>Name <input name="name" type="text" autocomplete="name" required></label>
+              <label>Email <input name="email" type="email" autocomplete="email" required></label>
+              <label>Company <input name="company" type="text" autocomplete="organization" required></label>
+              <label>Website <input name="website" type="text" inputmode="url" autocomplete="url" required> <span class="hint">If you have no site yet, write none.</span></label>
+              <label class="span-2">Monthly ad spend
+                <select name="ad-spend" required>
+                  <option value="" selected disabled>Choose a range</option>
+                  <option>Not running ads</option>
+                  <option>Under £1,000 a month</option>
+                  <option>£1,000 to £5,000 a month</option>
+                  <option>£5,000 to £15,000 a month</option>
+                  <option>More than £15,000 a month</option>
+                </select>
+              </label>
+              <label class="span-2">Main problem <textarea name="problem" required></textarea></label>
+            </div>
+            <p class="form-note">We'll use this to reply about the diagnostic. Read the <a href="/privacy">privacy notice</a>.</p>
+            <button class="button" type="submit">See where my leads are leaking</button>
+          </form>
         </div>
       </section>
     </main>
@@ -237,7 +323,6 @@
       <div class="wrap footer-grid">
         <address>
           <p class="footer-name">BLURA LTD</p>
-          <p>Growth diagnostics and implementation</p>
           <p>London (Park Royal / West London)</p>
         </address>
         <div class="footer-meta">
@@ -245,13 +330,16 @@
           <p>Founded October 2026</p>
         </div>
         <nav class="footer-legal" aria-label="Legal">
-          <a href="/privacy.html">Privacy</a>
-          <a href="/cookies.html">Cookies</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/cookies">Cookies</a>
+          <a href="/terms">Terms</a>
         </nav>
       </div>
-      <div class="wrap">
-        <p class="footer-end">© 2026 BLURA LTD</p>
-      </div>
+      <div class="wrap"><p class="fine">© 2026 BLURA LTD</p></div>
     </footer>
+    <script src="/js/gsap.min.js" defer></script>
+    <script src="/js/ScrollTrigger.min.js" defer></script>
+    <script src="/js/lenis.min.js" defer></script>
+    <script src="/js/motion.js" defer></script>
   </body>
 </html>

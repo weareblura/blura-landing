@@ -1,0 +1,14 @@
+{
+  "_comments": [
+    "Edit this file only. The build copies pricePublic and durationPublic onto the page while price or duration still look unfinished.",
+    "TODO: confirm the diagnostic price. Unconfirmed value: £[TBC].",
+    "TODO: confirm the turnaround. Unconfirmed value: [X] working days.",
+    "TODO: bookingUrl stays #book while the enquiry form is how people start. Replace it only with a real scheduling URL."
+  ],
+  "siteOrigin": "https://blura-landing.netlify.app",
+  "bookingUrl": "#book",
+  "price": "£[TBC]",
+  "duration": "[X] working days",
+  "pricePublic": "Price on request",
+  "durationPublic": "Agreed when we scope the diagnostic"
+}
