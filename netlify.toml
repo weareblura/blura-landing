@@ -7,6 +7,11 @@
   command = "bash scripts/build.sh"
   publish = "dist"
 
+# Form detection is off in the Netlify UI for this site. This setting makes
+# the deploy scan HTML forms anyway. The UI can still say detection is off.
+[build.processing]
+  ignore_html_forms = false
+
 [dev]
   command = "bash scripts/build.sh && python3 -m http.server 4321 -d dist"
   targetPort = 4321

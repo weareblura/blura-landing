@@ -20,7 +20,7 @@ Connect the GitHub repository to Netlify. `netlify.toml` sets:
 - Build command: `bash scripts/build.sh`
 - Publish directory: `dist`
 
-No environment variables are required. The enquiry form uses Netlify Forms (`data-netlify="true"` on the homepage). Form detection needs to be on for the site.
+No environment variables are required. The enquiry form uses Netlify Forms (`data-netlify="true"` on the homepage). `netlify.toml` sets `ignore_html_forms = false` so the deploy scans the form even if the Netlify UI still says form detection is off. After a deploy, the live homepage should no longer contain `data-netlify` — Netlify strips that attribute once it has registered the form.
 
 Pushes to the production branch publish the site. Pull requests get a deploy preview.
 
