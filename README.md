@@ -1,6 +1,6 @@
 # BLURA LTD
 
-Static landing page for BLURA LTD. HTML and CSS only. No analytics, no cookies, no secrets.
+Landing page for BLURA LTD. Static HTML and CSS. One self-hosted font. No analytics and no cookies.
 
 ## Run locally
 
@@ -11,29 +11,36 @@ python3 -m http.server 4321 -d dist
 
 Open http://localhost:4321
 
-The build copies `site/` into `dist/`. Serve `dist/`, so root-relative links resolve.
+Clean paths such as `/privacy` are rewritten in `netlify.toml`. The local Python server serves the `.html` files directly, so use `/privacy.html` locally, or open the Netlify preview for the clean URLs and the form.
 
-## Deploy on Netlify
+## Deploy
 
-Connect this GitHub repository to Netlify. Build settings are already in `netlify.toml`:
+Connect the GitHub repository to Netlify. `netlify.toml` sets:
 
 - Build command: `bash scripts/build.sh`
 - Publish directory: `dist`
 
-No environment variables are required. Do not add analytics tokens or other secrets.
+No environment variables are required. The enquiry form uses Netlify Forms (`data-netlify="true"` on the homepage). `netlify.toml` sets `ignore_html_forms = false` so the deploy scans the form even if the Netlify UI still says form detection is off. After a deploy, the live homepage should no longer contain `data-netlify` — Netlify strips that attribute once it has registered the form.
 
 Pushes to the production branch publish the site. Pull requests get a deploy preview.
 
-### Before sharing the live site
+## One config file
 
-1. Replace `https://blura.example` with the production origin (canonical URL, Open Graph, `robots.txt`, `sitemap.xml`). Search the repo for `blura.example`. Alternatively set `SITE_ORIGIN` in the Netlify UI, for example `https://blura.co.uk`, and the build will rewrite it. That value is a public URL, not a secret.
-2. Replace `mailto:book@blura.example` with the real booking link. It is not a live inbox. Search for `TODO`.
-3. Have the Privacy and Cookies pages reviewed. Both are marked as drafts and are not finished legal documents. `privacy@blura.example` is a placeholder.
+Edit only [`site/config.json`](site/config.json).
 
-Unknown URLs serve `404.html`. `/privacy` and `/cookies` rewrite to the matching pages.
+| Field | Now | On the page until it is filled in |
+| --- | --- | --- |
+| `price` | `£[TBC]` | Price on request |
+| `duration` | `[X] working days` | Agreed when we scope the diagnostic |
+| `bookingUrl` | `#book` | The hero button scrolls to the form |
+| `siteOrigin` | `https://blura-landing.netlify.app` | Canonical, Open Graph, sitemap, robots, llms.txt |
 
-## Fonts
+When `price` or `duration` no longer looks unfinished, the build prints that value instead of the public sentence. Set `SITE_ORIGIN` in the Netlify UI only when the public domain changes. It is not a secret. After changing the origin, the build recalculates the Content-Security-Policy hash for the JSON-LD script.
 
-[Bodoni Moda](https://github.com/indestructible-type/Bodoni) and [IBM Plex Sans](https://github.com/IBM/plex) are self-hosted under the SIL Open Font License. Licence texts are in `site/fonts/`.
+Also still open, in an HTML comment on the homepage: a real photograph of Ghassan. The monogram is a stand-in. Privacy, cookies and terms are drafts and need review.
 
-The monogram and Open Graph image can be regenerated with `python3 scripts/render_assets.py` (needs Pillow and fontTools). That script is not part of the Netlify build.
+The monogram and Open Graph image can be regenerated with `python3 scripts/render_assets.py` (Pillow and fontTools). That script is not part of the Netlify build.
+
+## Font
+
+[Schibsted Grotesk](https://github.com/schibsted/schibsted-grotesk) is self-hosted under the SIL Open Font License. The licence is in `site/fonts/`.
