@@ -1,16 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- TODO: replace https://blura.example with the production origin, or set SITE_ORIGIN for the build. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://blura.example/</loc>
+    <loc>__SITE_ORIGIN__/</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://blura.example/privacy.html</loc>
+    <loc>__SITE_ORIGIN__/privacy</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
-    <loc>https://blura.example/cookies.html</loc>
+    <loc>__SITE_ORIGIN__/cookies</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>__SITE_ORIGIN__/terms</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>__SITE_ORIGIN__/index.md</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>__SITE_ORIGIN__/llms.txt</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
 </urlset>

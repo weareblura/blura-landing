@@ -1,6 +1,7 @@
-# Static site. No secrets. Build copies site/ to dist/.
-# Optional: set SITE_ORIGIN in the Netlify UI (not a secret) to rewrite
-# https://blura.example in canonical, Open Graph, robots and sitemap URLs.
+# Static site. No secrets.
+# Commercial terms and the public origin live in site/config.json.
+# The build writes dist/_headers, including the Content-Security-Policy hash
+# for the homepage JSON-LD.
 
 [build]
   command = "bash scripts/build.sh"
@@ -24,14 +25,19 @@
   to = "/cookies.html"
   status = 200
 
+[[redirects]]
+  from = "/terms"
+  to = "/terms.html"
+  status = 200
+
+[[redirects]]
+  from = "/thanks"
+  to = "/thanks.html"
+  status = 200
+
 [[headers]]
   for = "/*"
   [headers.values]
-    X-Frame-Options = "DENY"
-    X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
-    Content-Security-Policy = "default-src 'self'; script-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'"
     Cache-Control = "public, max-age=0, must-revalidate"
 
 [[headers]]
@@ -60,11 +66,6 @@
     Cache-Control = "public, max-age=86400"
 
 [[headers]]
-  for = "/favicon-32.png"
-  [headers.values]
-    Cache-Control = "public, max-age=86400"
-
-[[headers]]
-  for = "/apple-touch-icon.png"
+  for = "/*.png"
   [headers.values]
     Cache-Control = "public, max-age=86400"
