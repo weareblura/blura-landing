@@ -1,0 +1,4 @@
+.netlify/
+dist/
+scripts/.font-instances/
+.DS_Store
