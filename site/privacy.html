@@ -3,101 +3,62 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!--
-      TODO before launch:
-      1. Replace https://blura.example with the production origin. Or set SITE_ORIGIN for the build.
-      2. Replace mailto:book@blura.example and privacy@blura.example with real addresses. Neither is a live inbox.
-      3. Have this draft reviewed before it is treated as the company's privacy notice.
-    -->
-    <title>Privacy notice (draft) — BLURA LTD</title>
-    <meta name="description" content="Draft privacy notice for BLURA LTD. A static London site with no analytics and no cookies, pending review under UK GDPR.">
-    <link rel="canonical" href="https://blura.example/privacy.html">
+    <title>Privacy notice (draft) — BLURA</title>
+    <meta name="description" content="Draft privacy notice for BLURA LTD, including what the enquiry form collects. Pending review under UK GDPR.">
+    <link rel="canonical" href="__SITE_ORIGIN__/privacy">
+    <meta property="og:title" content="Privacy notice (draft) — BLURA">
+    <meta property="og:description" content="Draft privacy notice for BLURA LTD, including what the enquiry form collects.">
+    <meta property="og:url" content="__SITE_ORIGIN__/privacy">
+    <meta property="og:image" content="__SITE_ORIGIN__/og.png">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="BLURA LTD">
     <meta property="og:locale" content="en_GB">
-    <meta property="og:title" content="Privacy notice (draft) — BLURA LTD">
-    <meta property="og:description" content="Draft privacy notice for BLURA LTD. A static London site with no analytics and no cookies, pending review under UK GDPR.">
-    <meta property="og:url" content="https://blura.example/privacy.html">
-    <meta property="og:image" content="https://blura.example/og.png">
-    <meta property="og:image:alt" content="BLURA LTD. Find where a UK business is losing leads and revenue.">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Privacy notice (draft) — BLURA LTD">
-    <meta name="twitter:description" content="Draft privacy notice for BLURA LTD. A static London site with no analytics and no cookies, pending review under UK GDPR.">
-    <meta name="twitter:image" content="https://blura.example/og.png">
-    <meta name="theme-color" content="#F2EFE6">
+    <meta name="theme-color" content="#080b10">
     <link rel="icon" href="/favicon.ico" sizes="32x32">
     <link rel="icon" href="/monogram.svg" type="image/svg+xml">
-    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="stylesheet" href="/styles.css">
   </head>
-  <body>
+  <body class="light">
     <a class="skip" href="#content">Skip to content</a>
-    <header class="site-header">
-      <div class="wrap header-inner">
-        <a class="brand" href="/">
-          <img class="mark" src="/monogram.svg" width="36" height="36" alt="">
-          <span class="brand-name">BLURA</span>
-        </a>
-        <nav class="nav" aria-label="Primary">
-          <a href="/#how">How it works</a>
-          <a href="/#work">The work</a>
-          <a href="/#questions">Questions</a>
-          <!-- TODO: replace with the real booking URL. mailto:book@blura.example is not a live inbox. -->
-          <a class="button button-small" href="mailto:book@blura.example?subject=Growth%20diagnostic%20call">Book a growth diagnostic call</a>
-        </nav>
-      </div>
-    </header>
+    <div class="nav-bar">
+      <header class="nav">
+        <a class="brand" href="/"><img src="/monogram.svg" width="28" height="28" alt="">BLURA</a>
+        <nav class="nav-links" aria-label="Primary"><a href="/#how">How it works</a></nav>
+        <details class="nav-toggle">
+          <summary>Menu</summary>
+          <nav class="sheet" aria-label="Primary"><a href="/#how">How it works</a></nav>
+        </details>
+      </header>
+    </div>
     <main id="content" class="page">
       <div class="wrap">
-        <h1>Privacy notice</h1>
-        <p class="draft" role="note"><strong>Draft, pending review</strong> This is a working notice for UK GDPR. It is not a final privacy notice, and it is not legal advice. It should be checked before anyone relies on it. Dated 29 November 2026.</p>
-
+<h1>Privacy notice</h1>
+        <p class="draft"><strong>Draft, pending review.</strong> Written with UK GDPR in mind. Not a final notice, and not legal advice. Dated 29 November 2026.</p>
         <h2>Who we are</h2>
-        <p>BLURA LTD is a UK company, Companies House number <a href="https://find-and-update.company-information.service.gov.uk/company/17502031">17502031</a>, founded in October 2026. The company is based in London (Park Royal / West London). Ghassan Alsaqati is its founder and director.</p>
-        <p>For this notice, BLURA LTD is the controller of any personal data described here. A registered office address is not published on this draft. A real privacy contact will be added before the notice is treated as final.</p>
-        <p>Placeholder only, not a live inbox: <a href="mailto:privacy@blura.example">privacy@blura.example</a>. Do not send personal data to that address.</p>
-
+        <p>BLURA LTD is a UK company, Companies House number <a href="https://find-and-update.company-information.service.gov.uk/company/17502031">17502031</a>, founded in October 2026. The company is based in London (Park Royal / West London). Ghassan Alsaqati is founder and director.</p>
+        <p>For this notice, BLURA LTD is the controller. A registered office and a dedicated privacy contact are not on this draft. Until they are, send a privacy request through the form on the homepage and say that it is a privacy request.</p>
+        <h2>The enquiry form</h2>
+        <p>The form asks for your name, email, company, website, monthly ad spend range, and a description of the main problem. We use that to reply and to judge whether a growth diagnostic is the right next step.</p>
+        <p>The working lawful basis is steps toward a contract, or a legitimate interest in answering a business enquiry. Both need review before this notice is final. We do not add you to a mailing list.</p>
+        <p>The form is handled by Netlify Forms. Netlify stores the submission so we can read it. Netlify describes its own processing at <a href="https://www.netlify.com/privacy/">netlify.com/privacy</a>. A honeypot field is there for spam filtering. It is not a question for you.</p>
+        <p>How long we keep an enquiry is not fixed in this draft. The working intention is to keep it while we deal with the enquiry and any work that follows, and otherwise only as long as a legal duty requires.</p>
         <h2>This website</h2>
-        <p>This is a static website. There is no account, no newsletter, no contact form and no analytics. The pages do not ask for your name or email address.</p>
-        <p>We do not set cookies, and we do not use advertising or analytics tools. See the <a href="/cookies.html">cookies note</a>, which is also a draft.</p>
-        <p>The “Book a growth diagnostic call” link is a placeholder mailto address. It is not a live inbox. When a real booking link is added, this notice will name that service and what it receives.</p>
-
-        <h2>If you contact the company</h2>
-        <p>Once a real address is published, an email you send will contain whatever you choose to include, such as your name, email address and the message. That correspondence would be used to reply and, if you ask, to arrange a growth diagnostic.</p>
-        <p>The lawful basis expected for that correspondence is steps taken toward a contract, or a legitimate interest in answering a business enquiry. Retention is not fixed in this draft: the working intention is to keep enquiry correspondence only for as long as it takes to handle the enquiry and any work that follows, and otherwise for as long as a legal obligation requires. Both points need review before publication.</p>
-
+        <p>The pages are static. There is no account and no analytics. We do not set cookies. See the <a href="/cookies">cookies note</a>, which is also a draft.</p>
         <h2>Hosting</h2>
-        <p>The site is hosted on Netlify. Delivering a page involves ordinary server data such as IP address, user agent and the page requested, so the site can be served and kept secure. We do not use that data for marketing. Netlify’s own role should be confirmed against the hosting terms before this notice is published. Netlify describes its processing at <a href="https://www.netlify.com/privacy/">netlify.com/privacy</a>.</p>
-
+        <p>The site is hosted on Netlify. Serving a page involves ordinary request data such as IP address, user agent and the page requested. We do not use that for marketing. Confirm this against the hosting terms before publication.</p>
         <h2>Sharing</h2>
-        <p>We do not sell personal data, and we do not pass it to advertisers. The host processes technical request data as described above. If a booking tool is added later, its provider will be named here before it is switched on.</p>
-
+        <p>We do not sell personal data. We do not pass it to advertisers. The host processes request data and form submissions as described above.</p>
         <h2>Your rights</h2>
-        <p>Under UK GDPR you can ask to:</p>
-        <ul>
-          <li>access the personal data we hold about you</li>
-          <li>correct it</li>
-          <li>erase it</li>
-          <li>restrict how it is used</li>
-          <li>object to certain processing</li>
-          <li>receive it in a portable form, where that right applies</li>
-        </ul>
-        <p>You can also complain to the Information Commissioner’s Office: <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk/make-a-complaint</a>.</p>
-        <p>Because these pages do not collect personal data themselves, there may be no record held against your name unless you have been in contact with the company by other means.</p>
-
-        <h2>Children</h2>
+        <p>Under UK GDPR you can ask to access, correct, erase or restrict personal data, object to certain uses, and ask for a portable copy where that right applies. You can complain to the Information Commissioner's Office at <a href="https://ico.org.uk/make-a-complaint/">ico.org.uk/make-a-complaint</a>.</p>
+        <h2>Who the site is written for</h2>
         <p>The site is written for businesses.</p>
-
         <h2>Changes</h2>
-        <p>This draft is dated 29 November 2026. The published notice will replace it, and the date will change when the text changes.</p>
+        <p>This draft is dated 29 November 2026. The date will change when the text changes.</p>
       </div>
     </main>
     <footer class="site-footer">
       <div class="wrap footer-grid">
         <address>
           <p class="footer-name">BLURA LTD</p>
-          <p>Growth diagnostics and implementation</p>
           <p>London (Park Royal / West London)</p>
         </address>
         <div class="footer-meta">
@@ -105,13 +66,12 @@
           <p>Founded October 2026</p>
         </div>
         <nav class="footer-legal" aria-label="Legal">
-          <a href="/privacy.html">Privacy</a>
-          <a href="/cookies.html">Cookies</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/cookies">Cookies</a>
+          <a href="/terms">Terms</a>
         </nav>
       </div>
-      <div class="wrap">
-        <p class="footer-end">© 2026 BLURA LTD</p>
-      </div>
+      <div class="wrap"><p class="fine">© 2026 BLURA LTD</p></div>
     </footer>
   </body>
 </html>

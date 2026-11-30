@@ -1,0 +1,19 @@
+# BLURA LTD
+
+> See where your enquiries are leaking.
+
+BLURA LTD helps established UK service businesses find the constraint holding growth back, then build the system that moves it forward. Companies House 17502031, founded October 2026, London (Park Royal / West London). Ghassan Alsaqati is founder and director. hello@blura.co.uk.
+
+The growth diagnostic on this site follows one enquiry across the website, ads, follow-up, CRM and sales. You leave with a written leak report, a walkthrough call, and a fix plan in priority order. __PRICE_PUBLIC__. __DURATION_PUBLIC__. Implementation after the diagnostic is scoped and priced separately.
+
+First client: Damas Accounting, a UK accounting firm.
+
+If the fix is wanted, the work can include websites, paid ads including Meta, lead generation, CRM setup and automation in HighLevel and Zoho, and AI automations.
+
+## Pages
+
+- [Home](__SITE_ORIGIN__/)
+- [Markdown copy](__SITE_ORIGIN__/index.md)
+- [Privacy, draft](__SITE_ORIGIN__/privacy)
+- [Cookies, draft](__SITE_ORIGIN__/cookies)
+- [Terms, draft](__SITE_ORIGIN__/terms)
