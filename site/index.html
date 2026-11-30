@@ -3,255 +3,335 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!--
-      TODO before launch:
-      1. Replace https://blura.example with the production origin (this page, privacy.html, cookies.html, robots.txt, sitemap.xml). Or set SITE_ORIGIN for the build.
-      2. Replace mailto:book@blura.example with the real booking link. It is not a live inbox.
-    -->
-    <title>BLURA LTD — Growth diagnostics and implementation</title>
-    <meta name="description" content="BLURA LTD finds where a UK business is losing leads and revenue, then builds the fix across the website, ads, follow-up, CRM and sales process.">
-    <link rel="canonical" href="https://blura.example/">
+    <title>BLURA — See exactly where your enquiries are leaking</title>
+    <meta name="description" content="BLURA follows one enquiry through the website, the ads, the reply, the CRM and the sale, then leaves a written leak report, a walkthrough and a fix plan.">
+    <link rel="canonical" href="__SITE_ORIGIN__/">
+    <meta property="og:title" content="BLURA — See exactly where your enquiries are leaking">
+    <meta property="og:description" content="A written leak report, a walkthrough and a fix plan for established UK service businesses. Implementation is scoped separately.">
+    <meta property="og:url" content="__SITE_ORIGIN__/">
+    <meta property="og:image" content="__SITE_ORIGIN__/og.png">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="BLURA LTD">
     <meta property="og:locale" content="en_GB">
-    <meta property="og:title" content="Find where a UK business is losing leads and revenue.">
-    <meta property="og:description" content="BLURA LTD finds where a UK business is losing leads and revenue, then builds the fix across the website, ads, follow-up, CRM and sales process.">
-    <meta property="og:url" content="https://blura.example/">
-    <meta property="og:image" content="https://blura.example/og.png">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="BLURA LTD. Find where a UK business is losing leads and revenue.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Find where a UK business is losing leads and revenue.">
-    <meta name="twitter:description" content="BLURA LTD finds where a UK business is losing leads and revenue, then builds the fix across the website, ads, follow-up, CRM and sales process.">
-    <meta name="twitter:image" content="https://blura.example/og.png">
-    <meta name="twitter:image:alt" content="BLURA LTD. Find where a UK business is losing leads and revenue.">
-    <meta name="theme-color" content="#F2EFE6">
-    <meta name="author" content="BLURA LTD">
+    <meta name="theme-color" content="#0a0a0a">
     <link rel="icon" href="/favicon.ico" sizes="32x32">
     <link rel="icon" href="/monogram.svg" type="image/svg+xml">
-    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="preload" href="/fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fonts/bodoni-moda-italic.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/styles.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "__SITE_ORIGIN__/#org",
+          "name": "BLURA LTD",
+          "url": "__SITE_ORIGIN__/",
+          "email": "hello@blura.co.uk",
+          "logo": "__SITE_ORIGIN__/monogram.svg",
+          "foundingDate": "2026-10",
+          "founder": { "@type": "Person", "name": "Ghassan Alsaqati", "jobTitle": "Founder and director" },
+          "identifier": { "@type": "PropertyValue", "name": "Companies House", "value": "17502031" },
+          "address": { "@type": "PostalAddress", "addressLocality": "London", "addressCountry": "GB" }
+        },
+        {
+          "@type": "ProfessionalService",
+          "@id": "__SITE_ORIGIN__/#service",
+          "name": "BLURA growth diagnostic",
+          "url": "__SITE_ORIGIN__/",
+          "provider": { "@id": "__SITE_ORIGIN__/#org" },
+          "areaServed": "GB",
+          "description": "A written look at where one enquiry leaks, across the website, the ads, the reply, the CRM and the sale. You leave with a leak report, a walkthrough and a priority plan. Implementation is scoped and priced separately."
+        }
+      ]
+    }
+    </script>
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>
-    <header class="site-header">
-      <div class="wrap header-inner">
-        <a class="brand" href="/">
-          <img class="mark" src="/monogram.svg" width="36" height="36" alt="">
-          <span class="brand-name">BLURA</span>
+    <div class="loader" role="status" aria-live="polite">
+      <div class="loader-center">
+        <div class="loader-brand">
+          <svg class="icon spark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"/></svg>
+          BLURA
+        </div>
+        <p>Find what’s holding growth back.</p>
+      </div>
+      <div class="loader-bar">
+        <div class="loader-track"><div class="loader-fill"></div></div>
+        <div class="loader-meta"><span>Loading</span><b data-count>000</b></div>
+      </div>
+    </div>
+    <noscript><style>.loader{display:none}</style></noscript>
+
+    <header class="topbar">
+      <div class="shell topbar-inner">
+        <a class="brand" href="#home">
+          <svg class="icon spark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"/></svg>
+          BLURA
         </a>
-        <nav class="nav" aria-label="Primary">
-          <a href="/#how">How it works</a>
-          <a href="/#work">The work</a>
-          <a href="/#questions">Questions</a>
-          <!-- TODO: replace with the real booking URL. mailto:book@blura.example is not a live inbox. -->
-          <a class="button button-small" href="mailto:book@blura.example?subject=Growth%20diagnostic%20call">Book a growth diagnostic call</a>
+        <nav class="nav-main" aria-label="Primary">
+          <a href="#home" aria-current="page">Home</a>
+          <a href="#works">Work</a>
+          <a href="#services">Services</a>
+          <a href="#about">Studio</a>
+          <a href="#about">Practice</a>
+          <a href="#contact" data-open>Contact</a>
         </nav>
+        <div class="tools">
+          <div class="clock"><span>Local time</span><b data-clock>9:41am</b></div>
+          <button class="menu-open" type="button" aria-expanded="false" aria-controls="nav"><span class="menu-word">Menu</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 7h4v4H4zm6 0h4v4h-4zm6 0h4v4h-4zM4 13h4v4H4zm6 0h4v4h-4zm6 0h4v4h-4z"/></svg></button>
+        </div>
       </div>
     </header>
+    <div class="menu-panel" id="nav" hidden>
+      <div class="shell menu-top">
+        <a class="brand" href="#home" data-close>
+          <svg class="icon spark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"/></svg>
+          BLURA
+        </a>
+        <button class="menu-close" type="button" data-close>Close <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
+      <nav class="shell menu-list" aria-label="Primary">
+        <a href="#home" data-close><span>01</span>Home</a>
+        <a href="#works" data-close><span>02</span>Work</a>
+        <a href="#services" data-close><span>03</span>Services</a>
+        <a href="#about" data-close><span>04</span>Studio</a>
+        <a href="#about" data-close><span>05</span>Practice</a>
+        <a href="#contact" data-open><span>06</span>Contact</a>
+      </nav>
+      <div class="shell menu-bottom">
+        <b data-clock>9:41am</b>
+        <a href="#contact" data-open>Let’s talk</a>
+      </div>
+    </div>
+
     <main id="content">
-      <section class="hero">
-        <div class="wrap">
-          <p class="kicker">Growth diagnostics and implementation</p>
-          <h1>Find where a UK business is <em>losing</em> leads and revenue.</h1>
-          <div class="hero-grid">
-            <div class="hero-copy">
-              <p class="deck">BLURA LTD is a growth diagnostics and implementation consultancy for UK small and medium businesses. We find where leads and revenue are being lost, across the website, the ads, the follow-up, the CRM and the sales process. Then we build the fix.</p>
-              <!-- TODO: replace with the real booking URL. mailto:book@blura.example is not a live inbox. -->
-              <a class="button" href="mailto:book@blura.example?subject=Growth%20diagnostic%20call">Book a growth diagnostic call</a>
-              <p class="note">Booking link to be added. The address on this button is a placeholder.</p>
+      <section class="hero" id="home">
+        <div class="reveal" data-reveal>
+          <img src="/assets/hero/after.jpg" alt="" width="2754" height="1536" fetchpriority="high">
+          <canvas hidden></canvas>
+        </div>
+        <div class="veil"></div>
+        <p class="watermark" aria-hidden="true">BLURA</p>
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><i></i>For the next stage of your business</p>
+            <h1>
+              <span>See exactly where</span>
+              <span>your enquiries are</span>
+              <span>leaking.</span>
+            </h1>
+            <p class="rate"><span class="stars" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="m12 3 2.4 6.5H21l-5.3 4 2 6.5L12 16.8 6.3 20l2-6.5L3 9.5h6.6z"/></svg><svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="m12 3 2.4 6.5H21l-5.3 4 2 6.5L12 16.8 6.3 20l2-6.5L3 9.5h6.6z"/></svg><svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="m12 3 2.4 6.5H21l-5.3 4 2 6.5L12 16.8 6.3 20l2-6.5L3 9.5h6.6z"/></svg><svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="m12 3 2.4 6.5H21l-5.3 4 2 6.5L12 16.8 6.3 20l2-6.5L3 9.5h6.6z"/></svg><svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="m12 3 2.4 6.5H21l-5.3 4 2 6.5L12 16.8 6.3 20l2-6.5L3 9.5h6.6z"/></svg></span>For established UK firms</p>
+            <div class="actions">
+              <a class="pill dark" href="#contact" data-open>Let’s talk <span class="badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+              <a class="pill outline" href="#works">View work</a>
             </div>
-            <aside class="index" aria-labelledby="where-label">
-              <p class="kicker" id="where-label">Where we look</p>
-              <ol>
-                <li><span class="num" aria-hidden="true">01</span> Website</li>
-                <li><span class="num" aria-hidden="true">02</span> Paid ads</li>
-                <li><span class="num" aria-hidden="true">03</span> Follow-up</li>
-                <li><span class="num" aria-hidden="true">04</span> CRM</li>
-                <li><span class="num" aria-hidden="true">05</span> Sales process</li>
-              </ol>
-            </aside>
           </div>
-          <dl class="facts">
+          <div class="hero-side">
+            <div class="card">
+              <div class="card-row">
+                <div class="tile" aria-hidden="true"><svg class="icon spark" viewBox="0 0 48 48"><path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"/></svg></div>
+                <div class="panel">
+                  <div>
+                    <p class="cap" data-cap>The report</p>
+                    <strong data-title>Where it leaks.</strong>
+                  </div>
+                  <div class="card-nav">
+                    <div class="dots">
+                      <button type="button" aria-label="The report" aria-current="true" data-dot="0"></button>
+                      <button type="button" aria-label="The call" data-dot="1"></button>
+                      <button type="button" aria-label="The plan" data-dot="2"></button>
+                    </div>
+                    <div class="arrows">
+                      <button type="button" data-prev aria-label="Previous"><svg class="icon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+                      <button type="button" data-next aria-label="Next"><svg class="icon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
             <div>
-              <dt>Company</dt>
-              <dd>BLURA LTD</dd>
+              <p class="partner-label">The path</p>
+              <ul class="partners">
+                <li><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Website</li>
+                <li><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Ads</li>
+                <li><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Reply</li>
+                <li><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>CRM</li>
+                <li><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Pages</li>
+                <li><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Close</li>
+                <li><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Sale</li>
+              </ul>
             </div>
+          </div>
+        </div>
+        <div class="shell status">
+          <span>Founded in 2026</span>
+          <span class="mid">London, Park Royal</span>
+          <span>Scroll to explore</span>
+        </div>
+      </section>
+
+      <section class="shell about" id="about">
+        <div class="globe-wrap">
+          <p class="eyebrow"><i></i>The studio</p>
+          <svg class="icon globe-bg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1"/><path fill="none" stroke="currentColor" stroke-width="1" d="M3 12h18M12 3c2.5 2.8 3.8 5.8 3.8 9S14.5 18.2 12 21c-2.5-2.8-3.8-5.8-3.8-9S9.5 5.8 12 3z"/></svg>
+          <p class="globe-note"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.4"/><path fill="none" stroke="currentColor" stroke-width="1.4" d="M3 12h18M12 3c2.5 2.8 3.8 5.8 3.8 9S14.5 18.2 12 21c-2.5-2.8-3.8-5.8-3.8-9S9.5 5.8 12 3z"/></svg><span>Run from London. One founder, accountable for the work.</span></p>
+        </div>
+        <div class="statement">
+          <h2>We help owners see what is holding growth back, <em>then turn that into a system that moves.</em></h2>
+          <div class="about-row">
             <div>
-              <dt>Companies House</dt>
-              <dd>No. 17502031</dd>
-            </div>
-            <div>
-              <dt>Founded</dt>
-              <dd>October 2026</dd>
-            </div>
-            <div>
-              <dt>Based</dt>
-              <dd>London (Park Royal / West London)</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-      <section class="chapter" id="problem">
-        <div class="wrap chapter-grid">
-          <p class="kicker">01</p>
-          <div class="chapter-body">
-            <h2>The loss is in the joins</h2>
-            <p>A website, a run of ads, a CRM login and a way of selling are often already in place. The leak is usually between those pieces.</p>
-            <p>A click lands on a page that does not make the next step plain. An enquiry comes in and waits. Follow-up depends on whoever remembers. The sales process is a habit spread across inboxes. Money keeps being spent, and the business cannot point to the place it is being lost.</p>
-            <p>The diagnostic is that account: where leads and revenue are dropping, named clearly, before anything is built.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="how">
-        <div class="wrap chapter-grid">
-          <p class="kicker">02</p>
-          <div class="chapter-body">
-            <h2>Diagnose, then implement</h2>
-            <div class="steps">
-              <article class="step">
-                <span class="step-num">01</span>
-                <h3>Diagnose</h3>
-                <p>We go through the website, paid ads, follow-up, the CRM and the sales process, and set out where leads and revenue are being lost.</p>
-              </article>
-              <article class="step">
-                <span class="step-num">02</span>
-                <h3>Implement</h3>
-                <p>We build what the diagnosis calls for. That can be the website, paid ads, lead generation, CRM setup and automation, and AI automations, in the combination the business needs.</p>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="work">
-        <div class="wrap chapter-grid">
-          <p class="kicker">03</p>
-          <div class="chapter-body">
-            <h2>What BLURA does</h2>
-            <p class="intro">What gets built follows from the diagnosis.</p>
-            <dl class="work">
-              <div>
-                <dt>Websites</dt>
-                <dd>Pages that state the offer plainly and give an enquiry a clear place to land.</dd>
+              <p>Clarity. Direction. Growth.</p>
+              <div class="chips">
+                <a class="hot" href="mailto:hello@blura.co.uk" aria-label="Email hello@blura.co.uk"><svg class="icon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M6 6l12 12M18 6L6 18"/></svg></a>
+                <a href="#book" aria-label="The diagnostic"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+                <a href="/privacy" aria-label="Privacy notice"><svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
               </div>
-              <div>
-                <dt>Paid ads</dt>
-                <dd>Advertising, including on Meta, connected to what happens after the click.</dd>
-              </div>
-              <div>
-                <dt>Lead generation</dt>
-                <dd>A steady route for the right enquiries to reach the business.</dd>
-              </div>
-              <div>
-                <dt>CRM setup and automation</dt>
-                <dd>HighLevel and Zoho, set up and automated so follow-up is part of the system.</dd>
-              </div>
-              <div>
-                <dt>AI automations</dt>
-                <dd>Automations that take defined, repetitive work out of the process.</dd>
-              </div>
-            </dl>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="who">
-        <div class="wrap chapter-grid">
-          <p class="kicker">04</p>
-          <div class="chapter-body">
-            <h2>Who it is for</h2>
-            <p>UK small and medium businesses that want a clear account of where leads and revenue are being lost, and the fix built so growth is systemised and can recur.</p>
-            <p class="client"><span class="kicker">Client</span> The first client is Damas Accounting, a UK accounting firm.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="founder">
-        <div class="wrap chapter-grid">
-          <p class="kicker">05</p>
-          <div class="chapter-body">
-            <h2>From the founder</h2>
-            <p class="founder-name">Ghassan Alsaqati</p>
-            <p class="founder-role kicker">Founder and director</p>
-            <p>Ghassan Alsaqati is the founder and director of BLURA LTD. The company is based in London (Park Royal / West London).</p>
-            <p>He holds the work to a high standard, with accountability and clear commitments. The aim is recurring, systemised growth, rather than one-off hacks.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="chapter" id="questions">
-        <div class="wrap chapter-grid">
-          <p class="kicker">06</p>
-          <div class="chapter-body">
-            <h2>Questions</h2>
-            <div class="faq">
-              <details>
-                <summary>What is a growth diagnostic?</summary>
-                <p>A clear look at where a business is losing leads and revenue: the website, paid ads, follow-up, the CRM and the sales process. It comes before the build, so the work that follows is the work the business needs.</p>
-              </details>
-              <details>
-                <summary>What do you build?</summary>
-                <p>Websites, paid ads (including on Meta), lead generation, CRM setup and automation in HighLevel and Zoho, and AI automations. The diagnosis decides which of these are in scope.</p>
-              </details>
-              <details>
-                <summary>Does the work include implementation?</summary>
-                <p>Yes. BLURA diagnoses where leads and revenue are being lost, and then builds the fix.</p>
-              </details>
-              <details>
-                <summary>Who do you work with?</summary>
-                <p>UK small and medium businesses. The first client is Damas Accounting, a UK accounting firm.</p>
-              </details>
-              <details>
-                <summary>Where is BLURA based?</summary>
-                <p>London (Park Royal / West London). BLURA LTD is a UK company, Companies House number 17502031, founded in October 2026. Ghassan Alsaqati is the founder and director.</p>
-              </details>
-              <details>
-                <summary>How do we start?</summary>
-                <p>Book a growth diagnostic call. The booking link on this site is a placeholder until a live link is added.</p>
-              </details>
             </div>
+            <a class="pill outline" href="#services">About the work</a>
           </div>
         </div>
       </section>
 
-      <section class="close" id="book">
-        <div class="wrap">
-          <h2>Book a growth diagnostic call</h2>
-          <p class="deck">If leads are slipping between the ads, the website and the follow-up, start by having that traced.</p>
-          <!-- TODO: replace with the real booking URL. mailto:book@blura.example is not a live inbox. -->
-          <a class="button" href="mailto:book@blura.example?subject=Growth%20diagnostic%20call">Book a growth diagnostic call</a>
-          <p class="note">Booking link to be added. The address on this button is a placeholder.</p>
+      <ul class="shell band" aria-label="Clarity, direction, growth">
+        <li class="light">Clarity</li>
+        <li class="accent">Direction</li>
+        <li class="dark" aria-hidden="true"><svg class="icon" style="width:2.25rem;height:2.25rem" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 12h14M13 6l6 6-6 6"/></svg></li>
+        <li class="ghost">Growth</li>
+      </ul>
+
+      <section class="shell works" id="works">
+        <div class="works-head">
+          <p class="chip-eye eyebrow"><i></i>The diagnostic</p>
+          <h2>What you leave with</h2>
+        </div>
+        <div class="cards">
+          <a class="work" href="#book">
+            <div class="work-top"><span>Report — 2026</span><span class="work-go"><svg class="icon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7 17 17 7M9 7h8v8"/></svg></span></div>
+            <div class="work-body">
+              <h3>Leak report <svg class="icon spark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"/></svg></h3>
+              <p>A written look at where one enquiry drops off, across the site, the ads and the sale.</p>
+              <div class="tags"><span>Report</span><span>Path</span><span>Leaks</span></div>
+            </div>
+          </a>
+          <a class="work" href="#book">
+            <div class="work-top"><span>Call — 2026</span><span class="work-go"><svg class="icon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7 17 17 7M9 7h8v8"/></svg></span></div>
+            <div class="work-body">
+              <h3>Walkthrough <svg class="icon spark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"/></svg></h3>
+              <p>A call to walk the report, and to separate the symptom from the constraint.</p>
+              <div class="tags"><span>Call</span><span>Evidence</span><span>Priority</span></div>
+            </div>
+          </a>
+          <a class="work" href="#book">
+            <div class="work-top"><span>Plan — 2026</span><span class="work-go"><svg class="icon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7 17 17 7M9 7h8v8"/></svg></span></div>
+            <div class="work-body">
+              <h3>Fix plan <svg class="icon spark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"/></svg></h3>
+              <p>A priority order. The plan is yours if you do not want it built.</p>
+              <div class="tags"><span>Plan</span><span>Choice</span><span>Scope</span></div>
+            </div>
+          </a>
+          <a class="work" href="#book">
+            <div class="work-top"><span>Build — 2026</span><span class="work-go"><svg class="icon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7 17 17 7M9 7h8v8"/></svg></span></div>
+            <div class="work-body">
+              <h3>The build <svg class="icon spark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"/></svg></h3>
+              <p>If you want the fix built, that work is scoped and priced on its own.</p>
+              <div class="tags"><span>Sites</span><span>Ads</span><span>CRM</span></div>
+            </div>
+          </a>
         </div>
       </section>
+
+      <section class="shell services" id="services">
+        <p class="eyebrow"><i></i>Services</p>
+        <h2>What the work covers</h2>
+        <ol class="rows">
+          <li><a href="#book"><span class="n">01</span><h3>Find the constraint</h3><p>We follow one enquiry and write down where it leaks.</p><span class="go"><svg class="icon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="#book"><span class="n">02</span><h3>Choose the move</h3><p>The plan is yours. Use it yourself, or ask us to build.</p><span class="go"><svg class="icon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="#book"><span class="n">03</span><h3>Build the system</h3><p>Implementation is separate, with a clear scope.</p><span class="go"><svg class="icon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+          <li><a href="#book"><span class="n">04</span><h3>Measure the change</h3><p>Review what changes, then reassess the constraint.</p><span class="go"><svg class="icon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 12h14M13 6l6 6-6 6"/></svg></span></a></li>
+        </ol>
+      </section>
+
+      <div class="shell stats-wrap" id="book">
+        <div class="stats">
+          <p class="eyebrow"><i></i>The offer</p>
+          <h2>What you leave with, in plain figures.</h2>
+          <div class="stat-grid">
+            <p><strong data-to="5">0</strong><span>Places on the path</span></p>
+            <p><strong data-to="3">0</strong><span>Things you leave with</span></p>
+            <p><strong data-to="1">0</strong><span>Plan, in order</span></p>
+            <p><strong data-to="2">0</strong><span>Choices after it</span></p>
+          </div>
+        </div>
+      </div>
     </main>
-    <footer class="site-footer">
-      <div class="wrap footer-grid">
-        <address>
-          <p class="footer-name">BLURA LTD</p>
-          <p>Growth diagnostics and implementation</p>
-          <p>London (Park Royal / West London)</p>
-        </address>
-        <div class="footer-meta">
-          <p><a href="https://find-and-update.company-information.service.gov.uk/company/17502031">Companies House no. 17502031</a></p>
-          <p>Founded October 2026</p>
+
+    <footer class="footer">
+      <div class="shell footer-in">
+        <div class="cta">
+          <h2>Your next move. Made clearer.</h2>
+          <a class="pill light" href="#contact" data-open>Let’s talk <span class="badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
         </div>
-        <nav class="footer-legal" aria-label="Legal">
-          <a href="/privacy.html">Privacy</a>
-          <a href="/cookies.html">Cookies</a>
-        </nav>
+        <div class="cols">
+          <div>
+            <a class="brand" href="#home">
+              <svg class="icon spark" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2c2.2 13.8 7.9 19.6 22 22-14.1 2.4-19.8 8.2-22 22-2.2-13.8-7.9-19.6-22-22 14.1-2.4 19.8-8.2 22-22Z"/></svg>
+              BLURA
+            </a>
+            <p>See the constraint. Move forward with clarity. First client: Damas Accounting, a UK accounting firm. Named once. No result is claimed.</p>
+          </div>
+          <div>
+            <h3>Company</h3>
+            <a href="#about">Studio</a>
+            <a href="#services">Services</a>
+            <a href="mailto:hello@blura.co.uk">hello@blura.co.uk</a>
+          </div>
+          <div>
+            <h3>The work</h3>
+            <a href="#works">The report</a>
+            <a href="#works">The call</a>
+            <a href="#works">The plan</a>
+            <a href="#works">The build</a>
+          </div>
+          <div>
+            <h3>Notes</h3>
+            <a href="/privacy">Privacy</a>
+            <a href="/cookies">Cookies</a>
+            <a href="/terms">Terms</a>
+            <p>__PRICE_PUBLIC__. __DURATION_PUBLIC__. Any build is scoped and priced separately.</p>
+          </div>
+        </div>
+        <div class="legal">
+          <p>© 2026 BLURA LTD · Companies House 17502031 · London</p>
+          <nav aria-label="Legal">
+            <a href="/privacy">Privacy</a>
+            <a href="/cookies">Cookies</a>
+            <a href="/terms">Terms</a>
+          </nav>
+        </div>
       </div>
-      <div class="wrap">
-        <p class="footer-end">© 2026 BLURA LTD</p>
-      </div>
+      <p class="foot-mark" aria-hidden="true">BLURA</p>
     </footer>
+
+    <div class="modal" id="contact">
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="ask-title">
+        <button class="modal-x" type="button" data-close-modal aria-label="Close"><svg class="icon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M6 6l12 12M18 6L6 18"/></svg></button>
+        <p class="eyebrow"><i></i>The diagnostic</p>
+        <h2 id="ask-title">Tell us where it feels stuck.</h2>
+        <form name="diagnostic" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="diagnostic">
+          <input type="hidden" name="subject" value="Growth diagnostic enquiry">
+          <p class="hp"><label>Don’t fill this in <input name="bot-field"></label></p>
+          <label>Name <input name="name" autocomplete="name" required></label>
+          <label>Email <input name="email" type="email" autocomplete="email" required></label>
+          <label>What’s in the way <textarea name="problem" required></textarea></label>
+          <div class="modal-row">
+            <p>We’ll read this and write back about the diagnostic. <a href="/privacy">Privacy notice</a>. Don’t include confidential client information.</p>
+            <button class="pill dark" type="submit">Send <span class="badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <script type="module" src="/js/motion.js"></script>
   </body>
 </html>
