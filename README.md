@@ -32,17 +32,17 @@ Edit only [`site/config.json`](site/config.json).
 | --- | --- | --- |
 | `price` | `£[TBC]` | Price on request |
 | `duration` | `[X] working days` | Agreed when we scope the diagnostic |
-| `bookingUrl` | `#book` | The hero button scrolls to the form |
+| `bookingUrl` | `#book` | Kept for later. The page opens the enquiry form from “Let’s talk” |
 | `siteOrigin` | `https://blura-landing.netlify.app` | Canonical, Open Graph, sitemap, robots, llms.txt |
 
 When `price` or `duration` no longer looks unfinished, the build prints that value instead of the public sentence. Set `SITE_ORIGIN` in the Netlify UI only when the public domain changes. It is not a secret. After changing the origin, the build recalculates the Content-Security-Policy hash for the JSON-LD script.
 
-Also still open, in an HTML comment on the homepage: a real photograph of Ghassan. The monogram is a stand-in. Privacy, cookies and terms are drafts and need review.
+Privacy, cookies and terms are drafts and need review.
 
 The monogram and Open Graph image can be regenerated with `python3 scripts/render_assets.py` (Pillow and fontTools). That script is not part of the Netlify build.
 
 ## Fonts and motion
 
-[Onest](https://github.com/googlefonts/onest) and [Newsreader](https://github.com/productiontype/newsreader) are self-hosted under the SIL Open Font License. The licences are in `site/fonts/`.
+[Onest](https://github.com/googlefonts/onest) is self-hosted under the SIL Open Font License. The licence is in `site/fonts/`.
 
-The homepage loads self-hosted Lenis from `site/js/`. Nothing is loaded from a third-party CDN. Motion is skipped when the visitor prefers reduced motion.
+The homepage loads self-hosted Lenis 1.3.23 from `site/js/lenis.mjs`. Nothing is loaded from a third-party CDN. Smooth scroll is off on touch, and motion is skipped when the visitor prefers reduced motion. The hero photographs are the Lumora layer assets, stored under `site/assets/hero/`.
